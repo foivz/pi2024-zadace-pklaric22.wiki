@@ -12,12 +12,12 @@ Datum izrade: 24.03.2024.
 Svrha ovog dokumenta je specifikacija softverskih zahtjeva za sustav namijenjen praćenju narudžbi u restoranu studentskog centra Varaždin. Dokument je namijenjen cijelom razvojnom timu, uključujući programere, dizajnere, testere i projektne menadžere. Osim što je uloga ovog dokumenta osigurati jasnu i detaljnu osnovu za razvoj i implementaciju softverskog rješenja on je, također, ključan za usklađivanje očekivanja između naručitelja i izvođača. Stoga naručitelji (rukovodstvo SCVZ) također spadaju u ciljnu skupinu ovog dokumneta te ga mogu razumijeti. 
 
 ## 1.2 Opseg
-Razumijevanje i navigacija kroz širok asortiman jela u studentskim menzama često predstavlja izazov za studente, posebice za one koji tek započinju svoje studentsko putovanje. Ovaj izazov može rezultirati situacijom gdje studenti, potaknuti nesigurnošću oko isprobavanja novih jela, završavaju konstantno birajući ista, već poznata jela. Studentaste je koncipiran kao potpuno novo rješenje koje se usredotočuje na poboljšanje studentskog iskustva u menzi kroz digitalizaciju procesa odabira i narudžbe jela. Primarna svrha ovog rješenja je pružiti studentima platformu za pregled, ocjenjivanje i naručivanje jela, s posebnim naglaskom na smanjenje neodlučnosti kod probavanja novih, različitih jela i ubrzanje protoka narudžbi. Osim osnovne funkcionalnosti Studentaste uvodi i sistem nagrađivanja kroz skupljanje bodova koje studenti mogu pretvoriti u kupone. Ovi kuponi mogu se koristiti za plaćanje narudžbi unutar aplikacije, čime se studenti dodatno motiviraju na aktivno sudjelovanje u ocjenjivanju i naručivanju jela. Osim toga, softversko rješenje olakšava i rad zaposlenicima menze, omogućavajući im da evidentiraju uobičajene narudžbe napravljene na blagajni. Aplikacija će podržavati samo upis kompletnih menija, ne pojedinačnih stavki, radi lakše evidencije i bržeg procesiranja narudžbi. Studentaste, dakle, neće imati uvid u zalihe unutar menze te neće podržavati naručivanje jela izvan okvira studentskog restorana ili dostavu jela. Uvođenjem softverskog rješenja Studentaste očekujemo povećanje zadovoljstva studenata kroz pružanje transparentnih informacije o kvaliteti i popularnosti jela, znatno smanjenje vremena čekanja i djelomičnu eliminaciju redova, poboljšanje kvalitete usluge i ponude jela na temelju stvarnih povratnih informacija studenata.
+Razumijevanje i navigacija kroz širok asortiman jela u studentskim menzama često predstavlja izazov za studente, posebice za one koji tek započinju svoje studentsko putovanje. Ovaj izazov može rezultirati situacijom gdje studenti, potaknuti nesigurnošću oko isprobavanja novih jela, završavaju konstantno birajući ista, već poznata jela. _Studentaste_ je koncipiran kao potpuno novo rješenje koje se usredotočuje na poboljšanje studentskog iskustva u menzi kroz digitalizaciju procesa odabira i narudžbe jela. Primarna svrha ovog rješenja je pružiti studentima platformu za pregled, ocjenjivanje i naručivanje jela, s posebnim naglaskom na smanjenje neodlučnosti kod probavanja novih, različitih jela i ubrzanje protoka narudžbi. Osim osnovne funkcionalnosti _Studentaste_ uvodi i sistem nagrađivanja kroz skupljanje bodova koje studenti mogu pretvoriti u kupone. Ovi kuponi mogu se koristiti za plaćanje narudžbi unutar aplikacije, čime se studenti dodatno motiviraju na aktivno sudjelovanje u ocjenjivanju i naručivanju jela. Osim toga, softversko rješenje olakšava i rad zaposlenicima menze, omogućavajući im da evidentiraju uobičajene narudžbe napravljene na blagajni. Aplikacija će podržavati samo upis kompletnih menija, ne pojedinačnih stavki, radi lakše evidencije i bržeg procesiranja narudžbi. _Studentaste_, dakle, neće imati uvid u zalihe unutar menze te neće podržavati naručivanje jela izvan okvira studentskog restorana ili dostavu jela. Uvođenjem softverskog rješenja _Studentaste_ očekujemo povećanje zadovoljstva studenata kroz pružanje transparentnih informacije o kvaliteti i popularnosti jela, znatno smanjenje vremena čekanja i djelomičnu eliminaciju redova, poboljšanje kvalitete usluge i ponude jela na temelju stvarnih povratnih informacija studenata.
 
 ## 1.3 Definicije, akronimi i skraćenice
    * Studentski restoran, menza: Restoran koji pruža obroke za studente po subvencioniranim cijenama
    * A la carte narudžba: Student samostalno bira jela koja želi naručiti, odabrani obroci iz ponude menija
-   * Recenzije jela: Povratne informaije ostavljene od strane studenta nakon konzumiranja jela, uključujući ocjene i komentare o kvaliteti, količini i okusu
+   * Recenzije jela: Povratne informacije ostavljene od strane studenta nakon konzumiranja jela, uključujući ocjene i komentare o kvaliteti, količini i okusu
    * Status narudžbe: Trenutni status narudžbe studenta, koji može uključivati faze poput "Narudžba zadana", "U obradi", "Jelo pripremljeno", "Posluženo".
    * Meni: Sastoji se od juhe, glavnog jela, priloga i deserta
 
@@ -27,19 +27,19 @@ Razumijevanje i navigacija kroz širok asortiman jela u studentskim menzama čes
 3. "Srce - popis jela u studentskom restoranu" Srce, [Online]. Dostupno: https://issp.srce.hr/home/popisjela
 
 ## 1.5 Struktura dokumenta
-   * U _poglavlju 2_ detaljnije je opisana interakcija Studentaste-a sa korisnicima i drugim sustavima te je opisan kontekst u kojem se nalazi. Također, definirana su ograničenja koja utječu na softversko rješenje
-   * U _poglavlju 3_ definirani su i navedeni funkcionalni zahtjevi
-   * U _poglavlju 4_ definirani su i navedeni nefunkcionalni zahtjevi
-   * U _poglavlju 5_ vizualno su prikazana grafička sučelja Studentaste-a koja prikazuju interakciju korisnika sa samim softverskim rješenjem
+   * U _poglavlju 2_ detaljnije je opisana interakcija _Studentaste_-a sa korisnicima i drugim sustavima te je opisan kontekst u kojem se nalazi. Također, definirana su ograničenja koja utječu na softversko rješenje.
+   * U _poglavlju 3_ definirani su i navedeni funkcionalni zahtjevi.
+   * U _poglavlju 4_ definirani su i navedeni nefunkcionalni zahtjevi.
+   * U _poglavlju 5_ vizualno su prikazana grafička sučelja _Studentaste_-a koja prikazuju interakciju korisnika sa samim softverskim rješenjem.
 
 
 # 2. OPĆENITI OPIS
 ## 2.1 Perspektiva proizvoda
-"Studentaste" je potpuno samostalno softversko rješenje koje dohvaća podatke iz sustava "Srce" i sustava studentske menze. To omogućava aplikaciji da studentima pruža aktualne informacije. Interakcija sa "Srcem" i sustavom menze realizira se kroz integraciju API-ja i drugih web servisa, čime se omogućava glatka razmjenapodataka bez potrebe za direktnim djelovanjem korisnika ili osoblja.  
+_Studentaste_ je potpuno samostalno softversko rješenje koje dohvaća podatke iz sustava "Srce" i sustava studentske menze. To omogućava aplikaciji da studentima pruža aktualne informacije. Interakcija sa "Srcem" i sustavom menze realizira se kroz integraciju API-ja i drugih web servisa, čime se omogućava glatka razmjena podataka bez potrebe za direktnim djelovanjem korisnika ili osoblja.  
 
 
 ## 2.2 Funkcije proizvoda
-Glavne funkcije koje "Studentaste" mora sadržavati:
+Glavne funkcije koje _Studentaste_ mora sadržavati:
 
 * Registracija i prijava korisnika u sustav
 * Pregled menija i narudžba obroka
@@ -47,17 +47,17 @@ Glavne funkcije koje "Studentaste" mora sadržavati:
 * Recenzije i ocjenjivanje obroka
 * Nagrađivanje korisnika bodovima i kuponima
 * Evidencija narudžbi
-* Izvještavanje i praćenje popularnosti jela
-* Administracija kataloga jela
+* Izvještavanje i praćenje popularnosti menija
+* Administracija kataloga menija
 
 ## 2.3 Karakteristike korisnika
-U sustav "Studentaste" uključene su tri vrste korisnika, a to su studenti, zaposlenici studentskog restorana te administrator sustava. Studenti predstavljaju najbrojniju grupu korisnika s varirajućim stupnjevima računalne pismenosti i visokom predviđenom učestaloću korištenja. Oni koriste sustav uglanom za dvije ključne aktivnosti: naručivanje obroka i ocjenjivanje istih. Zaposlenici studentskog restorana, uključujući različite uloge poput blagajnika i menadžera, karakteriziraju se srednjom do visokom razinom računalne i tehničke pismenosti te će također intenzivno koristiti "Studentaste". Oni koriste sustav za evidenciju narudžbi i analizu statistike povezane s narudžbama i popularnošću jela. Administratori sustava, s visokom tehničkom pismenosti, imaju zadatak održavanja sustava i pružanja tehničke podrške, s pristupom svim dijelovima sustava.
+U sustav _Studentaste_ uključene su tri vrste korisnika, a to su studenti, zaposlenici studentskog restorana te administrator sustava. Studenti predstavljaju najbrojniju grupu korisnika s varirajućim stupnjevima računalne pismenosti i visokom predviđenom učestaloću korištenja. Oni koriste sustav uglavnom za dvije ključne aktivnosti: naručivanje obroka i ocjenjivanje istih. Zaposlenici studentskog restorana, uključujući različite uloge poput blagajnika i menadžera, karakteriziraju se srednjom do visokom razinom računalne i tehničke pismenosti te će također intenzivno koristiti _Studentaste_. Oni koriste sustav za evidenciju narudžbi i analizu statistike povezane s narudžbama i popularnošću jela. Administratori sustava, s visokom tehničkom pismenosti, imaju zadatak održavanja sustava i pružanja tehničke podrške, s pristupom svim dijelovima sustava.
 
 ## 2.4 Ograničenja
-Uzimajući u obzir da je za samu prijavu u "Studentaste" potrebno unijeti privatne podatke nužno je ponašati se u skladu s pravilima GDPR-a. Uzimajući u obzit specifičnosti problemske domene i karakteristike predloženog rješenja, nije identificirano prisustvo dodatnih ograničavajućih faktora. Hardveri današnjih mobilnih uređaja su dovoljno snažni za zahtjeve sustava "Studentaste". Očekuje se od izvođača ovog projekta da softversko rješenje bude u skladu s dobrim i ažurnim industrijskim standardima. 
+Uzimajući u obzir da je za samu prijavu u _Studentaste_ potrebno unijeti privatne podatke nužno je ponašati se u skladu s pravilima GDPR-a. Gledajući na specifičnosti problemske domene i karakteristike predloženog rješenja, nije identificirano prisustvo dodatnih ograničavajućih faktora. Hardveri današnjih mobilnih uređaja su dovoljno snažni za zahtjeve sustava _Studentaste_. Očekuje se od izvođača ovog projekta da softversko rješenje bude u skladu s dobrim i ažurnim industrijskim standardima. 
 
 ## 2.5 Pretpostavke i ovisnosti
-Iako se u vremenskom periodu izrade softverskog rješenja "Studentaste" ne očekuju izmjene u cijenama obroka u studentskim restoranima i u iznosima subvencija za studente, moguće je da će se to mijenjati u budućnosti. Također, potencijalno je moguća promjena i izlazak novih verzija API-ja o koje će ovo softversko rješenje koristiti za dohvaćanje podataka iz vanjskih sustava.
+Iako se u vremenskom periodu izrade softverskog rješenja _Studentaste_ ne očekuju izmjene u cijenama obroka u studentskim restoranima i u iznosima subvencija za studente, moguće je da će se to mijenjati u budućnosti. Također, potencijalno je moguća promjena i izlazak novih verzija API-ja o koje će ovo softversko rješenje koristiti za dohvaćanje podataka iz vanjskih sustava.
 
 ## 2.6 Ostalo
 Nema potrebe za elaboracijom ostalih aspekata budućeg softverskog rješenja.
@@ -70,7 +70,7 @@ Identifikator | FZ-1
 -| -|
 Zahtjev | Sustav će omogućiti prijavu korisnicima s važećim studentskim pravima koristeći X-icu ili JMBAG i lozinku.
 Obrazloženje | _Studentaste_ ograničava pristup autoriziranim korisnicima i štiti povjerljivost podataka. Valjanost studentskih prava provjerava se u skladu s Informacijskim sustavom studentskih prava (ISSP). Studentu će biti dane na izbor dvije mogućnosti prijave, skeniranje x-ice NFC skenerom na mobilnom uređaju ili upis JMBAG-a s predefiniranom lozinkom.
-Način provjere | Upis ispravnih korisničkih podataka treba rezultirati auspješnom autentifikacijom i pružiti korisniku pristup daljnjem radu. Ukoliko su korisnički podaci neispravni autentifikacija je neuspješna i ne smije se omogučiti rad u sustavu.
+Način provjere | Upis ispravnih korisničkih podataka treba rezultirati uspješnom autentifikacijom i pružiti korisniku pristup daljnjem radu. Ukoliko su korisnički podaci neispravni autentifikacija je neuspješna i ne smije se omogučiti rad u sustavu.
 Prioritet| 1
 Izvor/Porijeklo | Korisnički zahtjevi
 
@@ -89,7 +89,7 @@ Skica zaslona zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-
 Identifikator | FZ-3 
 -| -|
 Zahtjev | Sustav će omogućiti studentima recenziranje jela.
-Obrazloženje | _Studentaste_ omogućuje studentima recenziranje jela pod uvjetom da postoji povezana narudžba ne starija od 24 sata i omogućit će samo jednu recenziju po narudžbi kako bi se spriječila zlouporaba sustava i osigurala valjanost povratne informacije. Studenti mogu ocjeniti jelo na skali od 1 do 5, uključujući okus količinu i opcionalni komentar.
+Obrazloženje | _Studentaste_ omogućuje studentima recenziranje jela pod uvjetom da postoji povezana narudžba ne starija od 24 sata i omogućit će samo jednu recenziju po narudžbi kako bi se spriječila zlouporaba sustava i osigurala valjanost povratne informacije. Studenti mogu ocjeniti jelo na skali od 1 do 5, uključujući okus, količinu i opcionalni komentar.
 Način provjere | Verifikacija kroz testiranje sustava: 1. Provjera postoji li narudžba prije nego se recenzija dopusti 2. Provjera vremena narudžbe 3. Testiranje jedinstvenosti recenzije.
 Prioritet| 1
 Izvor/Porijeklo | Korisnički zahtjevi
@@ -99,7 +99,7 @@ Skica zaslona zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-
 Identifikator | FZ-4
 -| -|
 Zahtjev | Sustav će omogućiti generiranje i slanje izvještaja voditelju menze o prosječnim ocjenama menija ispod prosjeka.
-Obrazloženje | Omogućuje brzu reakciju i prilagodbu ponude menija koliko neki meni konstantno dobiva loše recenzije. 
+Obrazloženje | Omogućuje brzu reakciju i prilagodbu ponude menija, ukoliko neki meni konstantno dobiva loše recenzije bit će izmijenjen ili uklonjen. 
 Način provjere | Simulirat će se uvjeti koji pokreću generiranje i slanje izvještaja.
 Prioritet| 3
 Izvor/Porijeklo | Korisnički zahtjevi
@@ -145,7 +145,7 @@ Skica zaslona zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-
 Identifikator | FZ-9
 -| -|
 Zahtjev | Sustav će omogućiti praćenje statusa narudžbe
-Obrazloženje | Studentski dio aplikacije _Studentaste_ omogućit će praćenje statusa narudžbe. Moguća stanja narudžbe su: Narudžba zadana, U obradi, Jelo pripremljeno, Posluženo. 
+Obrazloženje | Studentski dio aplikacije _Studentaste_ omogućit će praćenje statusa narudžbe. Moguća stanja narudžbe su: "Narudžba zadana", "U obradi", "Jelo pripremljeno", "Posluženo". 
 Način provjere | Testirati mijenjaju li se stanja narudžbe u aplikaciji korektno
 Prioritet| 2
 Izvor/Porijeklo | Korisnički zahtjevi
