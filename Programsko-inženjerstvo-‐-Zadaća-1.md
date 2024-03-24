@@ -85,7 +85,7 @@ Izvor/Porijeklo | Korisnički zahtjevi
 Identifikator | FZ-3 
 -| -|
 Zahtjev | Sustav će omogućiti studentima recenziranje jela.
-Obrazloženje | _Studentaste_ omogućuje studentima recenziranje jela pod uvjetom da postoji povezana narudžba ne starija od 24 sata i omogućit će samo jednu recenziju po narudžbi kako bi se spriječila zlouporaba sustava i osigurala valjanost povratne informacije.
+Obrazloženje | _Studentaste_ omogućuje studentima recenziranje jela pod uvjetom da postoji povezana narudžba ne starija od 24 sata i omogućit će samo jednu recenziju po narudžbi kako bi se spriječila zlouporaba sustava i osigurala valjanost povratne informacije. Studenti mogu ocjeniti jelo na skali od 1 do 5, uključujući okus količinu i opcionalni komentar.
 Način provjere | Verifikacija kroz testiranje sustava: 1. Provjera postoji li narudžba prije nego se recenzija dopusti 2. Provjera vremena narudžbe 3. Testiranje jedinstvenosti recenzije.
 Prioritet| 1
 Izvor/Porijeklo | Korisnički zahtjevi
