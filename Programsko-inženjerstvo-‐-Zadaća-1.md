@@ -74,7 +74,7 @@ Način provjere | Upis ispravnih korisničkih podataka treba rezultirati auspje�
 Prioritet| 1
 Izvor/Porijeklo | Korisnički zahtjevi
 
-Skica ekrana zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Prijava%20u%20sustav.png)
+Skica zaslona zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Prijava%20u%20sustav.png)
 
 Identifikator | FZ-2 
 -| -|
@@ -84,7 +84,7 @@ Način provjere | Testiranjem provjeriti prikazuju li se recenzije jela i nakon 
 Prioritet| 2
 Izvor/Porijeklo | Korisnički zahtjevi
 
-Skica ekrana zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Naslovna%20strana.png)
+Skica zaslona zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Naslovna%20strana.png)
 
 Identifikator | FZ-3 
 -| -|
@@ -94,7 +94,7 @@ Način provjere | Verifikacija kroz testiranje sustava: 1. Provjera postoji li n
 Prioritet| 1
 Izvor/Porijeklo | Korisnički zahtjevi
 
-Skica ekrana zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Recenzija%20menia.png)
+Skica zaslona zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Recenzija%20menia.png)
 
 Identifikator | FZ-4
 -| -|
@@ -104,7 +104,7 @@ Način provjere | Simulirat će se uvjeti koji pokreću generiranje i slanje izv
 Prioritet| 3
 Izvor/Porijeklo | Korisnički zahtjevi
 
-Skica ekrana zahtjeva se može vidjeti [ovdje ](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Izvje%C5%A1taj%20voditelju%20smjene.png)
+Skica zaslona zahtjeva se može vidjeti [ovdje ](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Izvje%C5%A1taj%20voditelju%20smjene.png)
 
 Identifikator | FZ-5
 -| -|
@@ -114,7 +114,7 @@ Način provjere | Nakon nekoliko testnih recenzija izvještaj se uspoređuje sa 
 Prioritet| 4
 Izvor/Porijeklo | Korisnički zahtjevi
 
-Skica ekrana zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/najpop.png)
+Skica zaslona zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/najpop.png)
 
 Identifikator | FZ-6
 -| -|
@@ -140,7 +140,7 @@ Način provjere | Test kreiranja i obrade _a la carte_ narudžbe.
 Prioritet| 2
 Izvor/Porijeklo | Korisnički zahtjevi
 
-Skica ekrana zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/A%20la%20carte%20narud%C5%BEba.png)
+Skica zaslona zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/A%20la%20carte%20narud%C5%BEba.png)
 
 Identifikator | FZ-9
 -| -|
@@ -214,3 +214,25 @@ NFZ-8 - Sustav će obradu podataka prvoditi u skladu s pravilima GDPR-a.
 
 ## 4.6 Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva
+
+# 5. SKICE ZASLONA
+## 5.1 Skica zaslona za Prijavu u sustav
+![Prijava u sustav](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/3ddabb86-91e1-4be7-99ed-f4af57676544)
+
+## 5.2 Skica zaslona Naslovna strana
+![Naslovna strana](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/fdd5299b-85e8-49b4-ba03-688c8339e9e5)
+
+## 5.3 Skica _A la carte narudžbe_
+![A la carte narudžba](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/6c728672-45d4-4a9c-a389-8a0bf3a313d9)
+
+## 5.4 Skica zaslona Moje recenzije
+![Moje recenzije - povijest](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/d0f62e3e-841a-4f74-94d0-df577241f035)
+
+## 5.5 Skica zaslona Moj profil
+![Moj profil](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/eeeff7a4-cc88-4d29-b9ef-586f405cd9a1)
+
+## 5.6 Skica zaslona Recenzija menija
+![Recenzija menia](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/20226beb-5667-4a24-b1f9-d296f99021a6)
+
+
+
