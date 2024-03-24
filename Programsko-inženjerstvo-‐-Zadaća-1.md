@@ -60,7 +60,7 @@ Uzimajući u obzir da je za samu prijavu u "Studentaste" potrebno unijeti privat
 Iako se u vremenskom periodu izrade softverskog rješenja "Studentaste" ne očekuju izmjene u cijenama obroka u studentskim restoranima i u iznosima subvencija za studente, moguće je da će se to mijenjati u budućnosti. Također, potencijalno je moguća promjena i izlazak novih verzija API-ja o koje će ovo softversko rješenje koristiti za dohvaćanje podataka iz vanjskih sustava.
 
 ## 2.6 Ostalo
-Nema potrebe za elaboracijom ostalih aspekata budućeg softverskog rješenja
+Nema potrebe za elaboracijom ostalih aspekata budućeg softverskog rješenja.
 
 
 
@@ -68,65 +68,65 @@ Nema potrebe za elaboracijom ostalih aspekata budućeg softverskog rješenja
 
 Identifikator | FZ-1 
 -| -|
-Zahtjev | Sustav će omogućiti prijavu korisnicima s važećim studentskim pravima koristeći X-icu ili JMBAG i lozinku
-Obrazloženje | _Studentaste_ ograničava pristup autoriziranim korisnicima i štiti povjerljivost podataka. Valjanost studentskih prava provjerava se u skladu s Informacijskim sustavom studentskih prava (ISSP)
-Način provjere | Upis ispravnih korisničkih podataka treba rezultirati auspješnom autentifikacijom i pružiti korisniku pristup daljnjem radu. Ukoliko su korisnički podaci neispravni autentifikacija je neuspješna i ne smije se omogučiti rad u sustavu
+Zahtjev | Sustav će omogućiti prijavu korisnicima s važećim studentskim pravima koristeći X-icu ili JMBAG i lozinku.
+Obrazloženje | _Studentaste_ ograničava pristup autoriziranim korisnicima i štiti povjerljivost podataka. Valjanost studentskih prava provjerava se u skladu s Informacijskim sustavom studentskih prava (ISSP). Studentu će biti dane na izbor dvije mogućnosti prijave, skeniranje x-ice NFC skenerom na mobilnom uređaju ili upis JMBAG-a s predefiniranom lozinkom.
+Način provjere | Upis ispravnih korisničkih podataka treba rezultirati auspješnom autentifikacijom i pružiti korisniku pristup daljnjem radu. Ukoliko su korisnički podaci neispravni autentifikacija je neuspješna i ne smije se omogučiti rad u sustavu.
 Prioritet| 1
 Izvor/Porijeklo | Korisnički zahtjevi
 
 Identifikator | FZ-2 
 -| -|
-Zahtjev | Sustav će omogućiti prikaz svih dostupnih recenzija jela za posljednja 24 sata
-Obrazloženje | _Studentaste_ omogućuje pregled recenzija jela koje su unesene u sustav u posljednja 24 sata
-Način provjere | Testiranjem provjeriti prikazuju li se recenzije jela i nakon isteklog roka od 24 sata
+Zahtjev | Sustav će omogućiti prikaz svih dostupnih recenzija jela za posljednja 24 sata.
+Obrazloženje | _Studentaste_ omogućuje pregled recenzija jela koje su unesene u sustav u posljednja 24 sata.
+Način provjere | Testiranjem provjeriti prikazuju li se recenzije jela i nakon isteklog roka od 24 sata.
 Prioritet| 2
 Izvor/Porijeklo | Korisnički zahtjevi
 
 Identifikator | FZ-3 
 -| -|
-Zahtjev | Sustav će omogućiti studentima recenziranje jela
-Obrazloženje | _Studentaste_ omogućuje studentima recenziranje jela pod uvjetom da postoji povezana narudžba ne starija od 24 sata i omogućit će samo jednu recenziju po narudžbi kako bi se spriječila zlouporaba sustava i osigurala valjanost povratne informacije
-Način provjere | Verifikacija kroz testiranje sustava: 1. Provjera postoji li narudžba prije nego se recenzija dopusti 2. Provjera vremena narudžbe 3. Testiranje jedinstvenosti recenzije
+Zahtjev | Sustav će omogućiti studentima recenziranje jela.
+Obrazloženje | _Studentaste_ omogućuje studentima recenziranje jela pod uvjetom da postoji povezana narudžba ne starija od 24 sata i omogućit će samo jednu recenziju po narudžbi kako bi se spriječila zlouporaba sustava i osigurala valjanost povratne informacije.
+Način provjere | Verifikacija kroz testiranje sustava: 1. Provjera postoji li narudžba prije nego se recenzija dopusti 2. Provjera vremena narudžbe 3. Testiranje jedinstvenosti recenzije.
 Prioritet| 1
 Izvor/Porijeklo | Korisnički zahtjevi
 
 Identifikator | FZ-4
 -| -|
-Zahtjev | Sustav će omogućiti generiranje i slanje izvještaja voditelju menze o prosječnim ocjenama menija ispod prosjeka 
-Obrazloženje | Omogućuje brzu reakciju i prilagodbu ponude menija koliko neki meni konstantno dobiva loše recenzije 
-Način provjere | Simulirat će se uvjeti koji pokreću generiranje i slanje izvještaja
+Zahtjev | Sustav će omogućiti generiranje i slanje izvještaja voditelju menze o prosječnim ocjenama menija ispod prosjeka.
+Obrazloženje | Omogućuje brzu reakciju i prilagodbu ponude menija koliko neki meni konstantno dobiva loše recenzije. 
+Način provjere | Simulirat će se uvjeti koji pokreću generiranje i slanje izvještaja.
 Prioritet| 3
 Izvor/Porijeklo | Korisnički zahtjevi
 
 Identifikator | FZ-5
 -| -|
-Zahtjev | Sustav će omogućiti prikaz statistike najpopularnijih menija
-Obrazloženje | Temeljeno na ocjenama i narudžbama _Studentaste_ će pružati uvid u preference studenata s ciljem unaprijeđenje menija
-Način provjere | Nakon nekoliko testnih recenzija izvještaj se uspoređuje sa testnim ocjenama
+Zahtjev | Sustav će omogućiti prikaz statistike najpopularnijih menija.
+Obrazloženje | Temeljeno na ocjenama i narudžbama _Studentaste_ će pružati uvid u preference studenata s ciljem unaprijeđenje menija.
+Način provjere | Nakon nekoliko testnih recenzija izvještaj se uspoređuje sa testnim ocjenama.
 Prioritet| 4
 Izvor/Porijeklo | Korisnički zahtjevi
 
 Identifikator | FZ-6
 -| -|
-Zahtjev | Sustav će omogućiti dodijeljivanje poklon bodova korisnicima nakon recenzije 
-Obrazloženje | Nakon što student recenzira neki meni kao nagradu će dobiti poklon bodove. Na taj način _Studentaste_ potiče korisnike na interakciju
-Način provjere | Nakon što se recenzija potvrdi na saldo se trebaju dodati poklon bodovi
+Zahtjev | Sustav će omogućiti dodijeljivanje poklon bodova korisnicima nakon recenzije. 
+Obrazloženje | Nakon što student recenzira neki meni kao nagradu će dobiti poklon bodove. Na taj način _Studentaste_ potiče korisnike na interakciju.
+Način provjere | Nakon što se recenzija potvrdi na saldo se trebaju dodati poklon bodovi.
 Prioritet| 3
 Izvor/Porijeklo | Korisnički zahtjevi
 
 Identifikator | FZ-7
 -| -|
-Zahtjev | Sustav će omogućiti smanjivanje salda kupona pri plaćanju narudžbe 
-Obrazloženje | Student osvojene bodove pretvara u kupone. Nakon što napravi narudžbu i odluči se za korištenje kupona isti se skidaju sa ukupnog salda studenta
-Način provjere | Simulacija transakcija i praćenje salda kupona 
+Zahtjev | Sustav će omogućiti smanjivanje salda kupona pri plaćanju narudžbe. 
+Obrazloženje | Student osvojene bodove pretvara u kupone. Nakon što napravi narudžbu i odluči se za korištenje kupona isti se skidaju sa ukupnog salda studenta.
+Način provjere | Simulacija transakcija i praćenje salda kupona. 
 Prioritet| 3
 Izvor/Porijeklo | Korisnički zahtjevi
 
 Identifikator | FZ-8
 -| -|
-Zahtjev | Sustav će omogućiti _a la carte_ narudžbe
-Obrazloženje | Kako bi se smanjilo čekanje tokom kritičnih perioda u studentskom restoranu nužno je omogućiti _a la carte_ narudžbe
-Način provjere | Test kreiranja i obrade _a la carte_ narudžbe
+Zahtjev | Sustav će omogućiti _a la carte_ narudžbe.
+Obrazloženje | Kako bi se smanjilo čekanje tokom kritičnih perioda u studentskom restoranu nužno je omogućiti _a la carte_ narudžbe.
+Način provjere | Test kreiranja i obrade _a la carte_ narudžbe.
 Prioritet| 2
 Izvor/Porijeklo | Korisnički zahtjevi
 
@@ -140,41 +140,65 @@ Izvor/Porijeklo | Korisnički zahtjevi
 
 Identifikator | FZ-10
 -| -|
-Zahtjev | Sustav će omogućiti bilježenje vremena promjene statusa narudžbe
-Obrazloženje | Sustav bilježi vrijeme promjene svakog statusa radi izvještavanja o brzini pripreme. To se može koristiti kao indikator da određena stavka iz ponude jela stvara gužvu te da se treba prilagoditi
-Način provjere | Provjera točnosti bilježenja vremena između promjena statusa narudžbi
+Zahtjev | Sustav će omogućiti bilježenje vremena promjene statusa narudžbe.
+Obrazloženje | Sustav bilježi vrijeme promjene svakog statusa radi izvještavanja o brzini pripreme. To se može koristiti kao indikator da određena stavka iz ponude jela stvara gužvu te da se treba prilagoditi.
+Način provjere | Provjera točnosti bilježenja vremena između promjena statusa narudžbi.
 Prioritet| 4
 Izvor/Porijeklo | Korisnički zahtjevi
 
 Identifikator | FZ-11
 -| -|
-Zahtjev | Sustav će omogućiti evidentiranje narudžbe zaposlenicima
+Zahtjev | Sustav će omogućiti evidentiranje narudžbe zaposlenicima.
 Obrazloženje | U sustavu _Studentaste_ zaposlenicima će biti omogućeno evidentiranje narudžbi napravljenih na blaganji, ali tako da pri evidentiranju moraju zabilježiti kojem studentu pripada narudžba prema broju X-ice kako bi se studentu omogućilo recenziranje iste. Aplikacije će omogućiti samo upis narudžbe cijelog menija.
-Način provjere | Simulirana evidencija testnog korisnika 
+Način provjere | Simulirana evidencija testnog korisnika. 
 Prioritet| 2
 Izvor/Porijeklo | Korisnički zahtjevi
 
 Identifikator | FZ-12
 -| -|
-Zahtjev | Sustav će omogućiti definiranje dnevnih menija zaposlenicima
-Obrazloženje | U sustavu _Studentaste_ zaposlenicima će biti omogućeno definiranje i promjena dnenvih menija. Svakog dana definirat će se tri menija gdje svaki mora sadržaavati: Juhu, Glavno jelo, Prilog i Desert
-Način provjere | Usporedba dnevnih menija na stranicama studentskog restorana i u aplikaciji _Studentaste _
+Zahtjev | Sustav će omogućiti definiranje dnevnih menija zaposlenicima.
+Obrazloženje | U sustavu _Studentaste_ zaposlenicima će biti omogućeno definiranje i promjena dnenvih menija. Svakog dana definirat će se tri menija gdje svaki mora sadržaavati: Juhu, Glavno jelo, Prilog i Desert.
+Način provjere | Usporedba dnevnih menija na stranicama studentskog restorana i u aplikaciji _Studentaste_.
 Prioritet| 1
 Izvor/Porijeklo | Korisnički zahtjevi
 
 ## 3.1 Dinamika realizacije zahtjeva
 U inicijalnoj verziji _Studentaste_ softverskog rješenja realizirani će biti funkcionalni zahtjevi s prioritetom 1 i 2, bez kojih sustav nema svrhu:
-* FZ-1: Sustav će omogućiti prijavu korisnicima s važećim studentskim pravima koristeći X-icu ili JMBAG i lozinku
-* FZ-2: Sustav će omogućiti prikaz svih dostupnih recenzija jela za posljednja 24 sata
-* FZ-3: Sustav će omogućiti studentima recenziranje jela
-* FZ-8: Sustav će omogućiti _a la carte_ narudžbe
-* FZ-9: Sustav će omogućiti praćenje statusa narudžbe
-* FZ-11: Sustav će omogućiti evidentiranje narudžbe zaposlenicima
-* FZ-12: Sustav će omogućiti definiranje dnevnih menija zaposlenicima 
+* FZ-1: Sustav će omogućiti prijavu korisnicima s važećim studentskim pravima koristeći X-icu ili JMBAG i lozinku.
+* FZ-2: Sustav će omogućiti prikaz svih dostupnih recenzija jela za posljednja 24 sata.
+* FZ-3: Sustav će omogućiti studentima recenziranje jela.
+* FZ-8: Sustav će omogućiti _a la carte_ narudžbe.
+* FZ-9: Sustav će omogućiti praćenje statusa narudžbe.
+* FZ-11: Sustav će omogućiti evidentiranje narudžbe zaposlenicima.
+* FZ-12: Sustav će omogućiti definiranje dnevnih menija zaposlenicima. 
 
 U budućim verzijama _Studentaste_ softvera realizirat će se i ostali funkcionalni zahtjevi, zahtjevi s prioritetom 3 i 4:
-* FZ-4: Sustav će omogućiti generiranje i slanje izvještaja voditelju menze o prosječnim ocjenama menija ispod prosjeka 
-* FZ-5: Sustav će omogućiti prikaz statistike najpopularnijih menija
-* FZ-6: Sustav će omogućiti dodijeljivanje poklon bodova korisnicima nakon recenzije 
-* FZ-7: Sustav će omogućiti smanjivanje salda kupona pri plaćanju narudžbe 
-* FZ-10: Sustav će omogućiti bilježenje vremena promjene statusa narudžbe
+* FZ-4: Sustav će omogućiti generiranje i slanje izvještaja voditelju menze o prosječnim ocjenama menija ispod prosjeka. 
+* FZ-5: Sustav će omogućiti prikaz statistike najpopularnijih menija.
+* FZ-6: Sustav će omogućiti dodijeljivanje poklon bodova korisnicima nakon recenzije. 
+* FZ-7: Sustav će omogućiti smanjivanje salda kupona pri plaćanju narudžbe.
+* FZ-10: Sustav će omogućiti bilježenje vremena promjene statusa narudžbe.
+
+
+
+# 4. NEFUNKCIONALNI ZAHTJEVI
+## 4.1 Izgled softvera
+NFZ-1 - Sustav će biti dostupan i funkcionalan na različitim uređajima uključujući tablete, mobitele i desktop računala.
+NFZ-2 - Sustav će pratiti formalan odnosno korporativan stil grafičkog sučelja za interakciju s korisnicima.
+
+## 4.2 Upotrebljivost softvera
+NFZ-3 - Sustav će omogućiti intuitivno korisničko sučelje.
+NFZ-4 - Sustav će odgovarati na korisničke akcije unutar 2 sekunde osiguravajući fluidno iskustvo korištenja.
+NFZ-5 - Sustav će prikazivati afirmacijske poruke nakon svake korisnikove akcije koja uključuje slanje podataka, potvrđujući uspješno izvršavanje akcije.
+
+## 4.3 Performanse softvera
+NFZ-6 - Sustav će biti dostupan u radnom vremenu studentskog restorana.
+
+## 4.4 Izvođenje softvera i okruženje
+NFZ-7 - Sustav će fluidno raditi na Android verzijama 8.0 ili novijim, IOS 14 ili novijim i Windows 10 ili novijim operacijskim sustavima.
+
+## 4.5 Sigurnost i privatnost
+NFZ-8 - Sustav će obradu podataka prvoditi u skladu s pravilima GDPR-a.
+
+## 4.6 Ostalo
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva
