@@ -74,6 +74,8 @@ Način provjere | Upis ispravnih korisničkih podataka treba rezultirati auspje�
 Prioritet| 1
 Izvor/Porijeklo | Korisnički zahtjevi
 
+Skica ekrana zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Prijava%20u%20sustav.png)
+
 Identifikator | FZ-2 
 -| -|
 Zahtjev | Sustav će omogućiti prikaz svih dostupnih recenzija jela za posljednja 24 sata.
@@ -81,6 +83,8 @@ Obrazloženje | _Studentaste_ omogućuje pregled recenzija jela koje su unesene 
 Način provjere | Testiranjem provjeriti prikazuju li se recenzije jela i nakon isteklog roka od 24 sata.
 Prioritet| 2
 Izvor/Porijeklo | Korisnički zahtjevi
+
+Skica ekrana zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Naslovna%20strana.png)
 
 Identifikator | FZ-3 
 -| -|
@@ -90,6 +94,8 @@ Način provjere | Verifikacija kroz testiranje sustava: 1. Provjera postoji li n
 Prioritet| 1
 Izvor/Porijeklo | Korisnički zahtjevi
 
+Skica ekrana zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Recenzija%20menia.png)
+
 Identifikator | FZ-4
 -| -|
 Zahtjev | Sustav će omogućiti generiranje i slanje izvještaja voditelju menze o prosječnim ocjenama menija ispod prosjeka.
@@ -98,6 +104,8 @@ Način provjere | Simulirat će se uvjeti koji pokreću generiranje i slanje izv
 Prioritet| 3
 Izvor/Porijeklo | Korisnički zahtjevi
 
+Skica ekrana zahtjeva se može vidjeti [ovdje ](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/Izvje%C5%A1taj%20voditelju%20smjene.png)
+
 Identifikator | FZ-5
 -| -|
 Zahtjev | Sustav će omogućiti prikaz statistike najpopularnijih menija.
@@ -105,6 +113,8 @@ Obrazloženje | Temeljeno na ocjenama i narudžbama _Studentaste_ će pružati u
 Način provjere | Nakon nekoliko testnih recenzija izvještaj se uspoređuje sa testnim ocjenama.
 Prioritet| 4
 Izvor/Porijeklo | Korisnički zahtjevi
+
+Skica ekrana zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/najpop.png)
 
 Identifikator | FZ-6
 -| -|
@@ -129,6 +139,8 @@ Obrazloženje | Kako bi se smanjilo čekanje tokom kritičnih perioda u students
 Način provjere | Test kreiranja i obrade _a la carte_ narudžbe.
 Prioritet| 2
 Izvor/Porijeklo | Korisnički zahtjevi
+
+Skica ekrana zahtjeva se može vidjeti [ovdje](https://github.com/foivz/pi2024-zadace-pklaric22/blob/master/Documentation/A%20la%20carte%20narud%C5%BEba.png)
 
 Identifikator | FZ-9
 -| -|
