@@ -100,7 +100,7 @@ Identifikator | FZ-4
 -| -|
 Zahtjev | Sustav će omogućiti generiranje i slanje izvještaja voditelju menze o prosječnim ocjenama menija ispod prosjeka.
 Obrazloženje | Omogućuje brzu reakciju i prilagodbu ponude menija, ukoliko neki meni konstantno dobiva loše recenzije bit će izmijenjen ili uklonjen. 
-Način provjere | Simulirat će se uvjeti koji pokreću generiranje i slanje izvještaja.
+Način provjere | Simuliranje loših ocjena za određeno jelo kako bi se provjerilo šalje li se izvještaj za to jelo voditelju menze
 Prioritet| 3
 Izvor/Porijeklo | Korisnički zahtjevi
 
@@ -207,7 +207,7 @@ NFZ-5 - Sustav će prikazivati afirmacijske poruke nakon svake korisnikove akcij
 NFZ-6 - Sustav će biti dostupan u radnom vremenu studentskog restorana.
 
 ## 4.4 Izvođenje softvera i okruženje
-NFZ-7 - Sustav će fluidno raditi na Android verzijama 8.0 ili novijim, IOS 14 ili novijim i Windows 10 ili novijim operacijskim sustavima.
+NFZ-7 - Sustav će fluidno raditi na Windows 10 ili novijim operacijskim sustavima.
 
 ## 4.5 Sigurnost i privatnost
 NFZ-8 - Sustav će obradu podataka prvoditi u skladu s pravilima GDPR-a.
