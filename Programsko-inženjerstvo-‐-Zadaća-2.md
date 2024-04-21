@@ -9,3 +9,4 @@ Akademska godina: 2023./2024.
 
 Datum izrade: 21.04.2024.
 
+# 2.1 Opis slučajeva korištenja
