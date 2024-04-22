@@ -11,8 +11,8 @@ Datum izrade: 21.04.2024.
 
 # 2.1 Opis slučajeva korištenja
 Dijagramom slučaja korištenja opisani su slučajevi korištenja funkcionalnosti sustava i njihov međusobni odnos bez ulaženja u specifične detalje implementacije. Sustav _Studentaste_ prikazan je kao središnji dio dijagrama.
-<br>
-<br>
+<br/>
+<br/>
 ![Recenziranje jela](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/3d67b78d-ed96-428c-82af-e46628f00412)
 
 # 2.2 Specifikacija slučaja korištenja Dodavanje recenzije
@@ -32,11 +32,11 @@ Standardni proces | 1. Student odabire opciju za dodavanje recenzije unutar apli
 Alternativni procesi | **Ako narudžba ne postoji ili je starija od 24 sata:** Student dobiva poruku o grešci i povratak na prethodni korak bez mogućnosti dodavanja recenzije. <br/> **Ako je student već recenzirao narudžbu:** Sustav prikazuje poruku da je recenzija već dana i ne dozvoljava daljnje akcije.
 
 ## 2.2.2 Skice ekrana uključenih u Unos rezervacije
-<br>
-<br>
+<br/>
+<br/>
 ![Prijava u sustav](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/179ef64b-7efc-4a9c-8f11-21ff48e98b26)
-<br>
-<br>
+<br/>
+<br/>
 ![Recenzija menia](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/6d784000-bb32-4eec-91c2-84be9fb65b83)
 <br>
 <br>
