@@ -96,4 +96,5 @@ Alternativni procesi | U slučaju tehničkih problema, sustav pokušava ponoviti
 ![Izvještaj voditelju smjene](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/fbe2b38a-4f48-410b-b865-9028d26b983b)
 
 ## 2.3.3 Dijagram slijeda za slučaj korištenja _Generiranje izvještaja o ocjenama menija_
+![Dijagram slijeda - Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/ef4ddaf0-bafe-4e63-8fed-ab8943a238a6)
 
