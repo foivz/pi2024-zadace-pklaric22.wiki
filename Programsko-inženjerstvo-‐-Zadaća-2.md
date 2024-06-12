@@ -28,16 +28,16 @@ Drugi slučaj korištenja koji će se detaljno obraditi jest Generiranje izvješ
 
 Naslov | Opis
 -| -|
-Naziv | Dodavanje recenzije
-Kratki opis | Studenti mogu recenzirati jela koja su konzumirali, pružajući ocjene za okus i količinu, uz mogućnost dodavanja komentara, kako bi unaprijedili kvalitetu usluge studentskog restorana. 
-Sudionici | Student - glavni sudionik koji inicira slučaj korištenja. <br/> Sustav - odgovara na akciju studenta i pruža mehanizam za recenziju.
+Naziv | Slučaj korištenja: "Recenziranje jela"
+Kratki opis | Studenti mogu recenzirati jela koja su konzumirali, pružajući ocjene za okus i količinu, uz mogućnost dodavanja komentara kako bi unaprijedili kvalitetu usluge studentskog restorana.
+Sudionici | Student bira opciju za dodavanje recenzije unutar aplikacije nakon što je konzumirao jelo
 Okidači| Student bira opciju za dodavanje recenzije unutar aplikacije nakon što je konzumirao jelo.
 Preduvjet | Student mora biti autentificiran i mora postojati narudžba povezana s njegovim korisničkim računom koja nije starija od 24 sata. <br/> Student nije prethodno recenzirao tu specifičnu narudžbu.
 Stanje sustava nakon uspješnog izvršenja | Recenzija je dodana u sustav. <br/> Ako je primjenjivo, studentu se dodjeljuju bodovi za recenziju.
-Iznimke | Ako narudžba ne postoji ili je starija od 24 sata. <br/> Ako je student već dao recenziju za tu narudžbu.
-Stanje sustava nakon pojave iznimke | Sustav ne dopušta unos recenzije i prikazuje odgovarajuću poruku o grešci.
-Standardni proces | 1. Student odabire opciju za dodavanje recenzije unutar aplikacije. <br/> 2. Sustav provjerava da li postoji valjana narudžba. <br/> 3. Student unosi ocjenu za okus i količinu. <br/> 4. Student opcionalno dodaje tekstualni komentar. <br/> 5. Student potvrđuje i šalje recenziju. <br/> 6. Sustav pohranjuje recenziju i ažurira podatke. <br/> 7. Sustav dodjeljuje bodove studentu, ako je primjenjivo.
-Alternativni procesi | **Ako narudžba ne postoji ili je starija od 24 sata:** Student dobiva poruku o grešci i povratak na prethodni korak bez mogućnosti dodavanja recenzije. <br/> **Ako je student već recenzirao narudžbu:** Sustav prikazuje poruku da je recenzija već dana i ne dozvoljava daljnje akcije.
+Iznimke | Ako narudžba ne postoji ili je starija od 24 sata. <br/> Ako je student već recenzirao to jelo
+Stanje sustava nakon pojave iznimke | Sustav ne dopušta unos recenzije, prikazuje odgovarajuću poruku o grešci te vraća studenta na prethodni korak.
+Standardni proces | 1. Student pristupa Povijesti svojih narudžbi. <br/> 2. Sustav prikazuje popis naručenih jela. <br/> 3. Studnet bira jelo koje želi recenzirati. <br/> 4. Sustav provjerava jeli to jelo naručeno u zadnjih 24 sata. <br/> 5. Ako je naručeno u zadnjih 24 sata, sustav prikazuje formu za unos ocjene i komentara. <br/> 6. Student unosi ocjenu za okus i količinu. <br/> 7. Student opcionalno dodaje tekstualni komentar. <br/> 8. Student potvrđuje unos recenzije <br/> 9. Sustav provjerava postoji li već recenzija za to jelo <br/> 10. Ako ne postoji, sustav pohranjuje recenziju u bazu podataka <br/> 11. Sustav prikazuje poruku o uspješnom unosu recenzije <br/> 12. Sustav dodjeljuje poklon bodove studentu.
+Alternativni procesi | **A**   Student dobiva poruku o grešci i povratak na prethodni korak bez mogućnosti dodavanja recenzije. <br/> **Ako je student već recenzirao narudžbu:** Sustav prikazuje poruku da je recenzija već dana i ne dozvoljava daljnje akcije.
 
 ## 2.2.2 Skice ekrana uključenih u _Recenziranje jela_
 
