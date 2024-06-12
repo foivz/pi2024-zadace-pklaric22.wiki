@@ -105,3 +105,5 @@ Nakon obrade, sustav generira izvještaj. Generirani izvještaj šalje se vodite
 
 ![Dijagram slijeda - Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/ef4ddaf0-bafe-4e63-8fed-ab8943a238a6)
 
+## 2.3.4 Dijagram aktivnosti za slučaj korištenja _Generiranje izvještaja o ocjenama menija_
+![Dijagram aktivnosti - Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/1041e073-6b48-489d-a08c-d7a8ee14f364)
