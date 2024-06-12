@@ -75,22 +75,22 @@ Klasa Jelo ima atribute jeloId, naziv i opis, koji opisuju jelo dostupno za rece
 ![Recenziranje jela - dijagram klasa](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/b9a8e728-5a49-469b-897f-adec7fec27e7)
 
 
-# 2.3 Specifikacija slučaja korištenja _Generiranje izvještaja o ocjenama menija_
-## 2.3.1 Detaljna specifikacija slučaja korištenja _Generiranje izvještaja o ocjenama menija_
+# 2.3 Specifikacija slučaja korištenja _Generiranje izvještaja o menijima s prosječnim ocjenama ispod prosjeka_
+## 2.3.1 Detaljna specifikacija slučaja korištenja _Generiranje izvještaja o menijima s prosječnim ocjenama ispod prosjeka_
 Naslov | Opis
 -| -|
-Naziv | Generiranje izvještaja o ocjenama menija
-Kratki opis | Sustav automatski generira izvještaje o prosječnim ocjenama menija kako bi omogućio voditelju menze praćenje kvalitete poslužene hrane i identifikaciju menija s ocjenama ispod zadovoljavajućeg praga. 
-Sudionici | Sustav - automatski procesira podatke i generira izvještaj. <br/> Voditelj menze - prima izvještaj i koristi ga za donošenje odluka.
-Okidači|Postizanje minimalnog broja recenzija za određeni meni ili zakazano automatsko generiranje izvještaja na kraju dana/tjedna/mjeseca.
+Naziv | Slučaj korištenja: „Generiranje izvještaja o menijima s prosječnim ocjenama ispod prosjeka“
+Kratki opis | Sustav generira izvještaje o prosječnim ocjenama menija ispod predefiniranog prosjeka kako bi omogućio voditelju menze praćenje kvalitete poslužene hrane i identifikaciju menija s ocjenama ispod zadovoljavajućeg praga. 
+Sudionici | Voditelj menze – prima izvještaj i koristi ga za donošenje odluka
+Okidači| Postizanje prosječne ocjene nekog menija koja je ispod predefiniranog općeg praga prosječne ocjene svih menija
 Preduvjet | Recenzije za meni moraju biti dostupne u sustavu. <br/> Dostignut je minimalan broj recenzija za statističku obradu.
-Stanje sustava nakon uspješnog izvršenja | Izvještaj s prosječnim ocjenama je generiran i poslan voditelju menze. <br/> Sustav ažurira odgovarajući prikaz statistike za internu upotrebu.
+Stanje sustava nakon uspješnog izvršenja | Izvještaj s prosječnim ocjenama je generiran i poslan voditelju menze.
 Iznimke | Nedovoljan broj recenzija za pouzdanu statističku analizu. <br/> Tehnički problemi ili greške u sustavu tijekom generiranja izvještaja.
 Stanje sustava nakon pojave iznimke |Izvještaj nije generiran ili poslan. <br/> Sustav prikazuje odgovarajuću poruku o grešci ili obavijest voditelju o nedostatku podataka.
-Standardni proces | 1. Sustav na temelju unaprijed definiranog vremenskog rasporeda ili okidača pokreće generiranje izvještaja. <br/> 2. Provodi se obrada i analiza recenzija menija unutar definiranog vremenskog perioda. <br/> 3. Izračunavaju se prosječne ocjene za svaki meni. <br/> 4. Sustav identificira menije s prosječnim ocjenama ispod praga i priprema podatke za izvještaj. <br/> 5. Sustav generira izvještaj i šalje ga voditelju menze putem emaila ili unutar aplikacije. <br/> 6. Ažurira se dashboard za praćenje kvalitete menija s novim podacima iz izvještaja. 
+Standardni proces | 1. Sustav na temelju unaprijed definiranog vremenskog rasporeda i unaprijed definiranog praga prosječne ocjene pokreće generiranje izvještaja  <br/> 2. Provodi se obrada i analiza recenzija menija unutar definiranog vremenskog perioda. <br/> 3. 3.	Izračunavaju se prosječne ocjene za svaki meni <br/> 4. Sustav identificira menije s prosječnim ocjenama ispod praga i priprema podatke za izvještaj. <br/> 5. Sustav generira izvještaj i šalje ga voditelju menze putem e-maila ili unutar aplikacije. <br/> 6. Ažurira se dashboard za praćenje kvalitete menija s novim podacima iz izvještaja 
 Alternativni procesi | U slučaju tehničkih problema, sustav pokušava ponoviti proces nakon određenog vremena. <br/> Ako postoji nedovoljan broj recenzija, sustav obavještava voditelja da izvještaj ne može biti generiran i predlaže sljedeće korake (npr. čekanje na više recenzija ili pregled dostupnih podataka).
 
 ## 2.3.2 Skice ekrana uključenih u _Generiranje izvještaja o ocjenama menija_A
-![Izvještaj voditelju smjene](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/a305ffcb-3c7b-4625-a246-d903d4135036)
+
 
 
