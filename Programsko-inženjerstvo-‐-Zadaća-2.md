@@ -90,7 +90,9 @@ Stanje sustava nakon pojave iznimke |Izvještaj nije generiran ili poslan. <br/>
 Standardni proces | 1. Sustav na temelju unaprijed definiranog vremenskog rasporeda i unaprijed definiranog praga prosječne ocjene pokreće generiranje izvještaja  <br/> 2. Provodi se obrada i analiza recenzija menija unutar definiranog vremenskog perioda. <br/> 3. 3.	Izračunavaju se prosječne ocjene za svaki meni <br/> 4. Sustav identificira menije s prosječnim ocjenama ispod praga i priprema podatke za izvještaj. <br/> 5. Sustav generira izvještaj i šalje ga voditelju menze putem e-maila ili unutar aplikacije. <br/> 6. Ažurira se dashboard za praćenje kvalitete menija s novim podacima iz izvještaja 
 Alternativni procesi | U slučaju tehničkih problema, sustav pokušava ponoviti proces nakon određenog vremena. <br/> Ako postoji nedovoljan broj recenzija, sustav obavještava voditelja da izvještaj ne može biti generiran i predlaže sljedeće korake (npr. čekanje na više recenzija ili pregled dostupnih podataka).
 
-## 2.3.2 Skice ekrana uključenih u _Generiranje izvještaja o ocjenama menija_A
+## 2.3.2 Skice ekrana uključenih u _Generiranje izvještaja o ocjenama menija_
 
+![Generiranje izvještaja - Login](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/4911e235-db3a-46f0-b0e1-8d93d658f3fe)
+![Izvještaj voditelju smjene](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/fbe2b38a-4f48-410b-b865-9028d26b983b)
 
 
