@@ -90,7 +90,7 @@ Stanje sustava nakon pojave iznimke |Izvještaj nije generiran ili poslan. <br/>
 Standardni proces | 1. Sustav na temelju unaprijed definiranog vremenskog rasporeda i unaprijed definiranog praga prosječne ocjene pokreće generiranje izvještaja  <br/> 2. Provodi se obrada i analiza recenzija menija unutar definiranog vremenskog perioda. <br/> 3. 3.	Izračunavaju se prosječne ocjene za svaki meni <br/> 4. Sustav identificira menije s prosječnim ocjenama ispod praga i priprema podatke za izvještaj. <br/> 5. Sustav generira izvještaj i šalje ga voditelju menze putem e-maila ili unutar aplikacije. <br/> 6. Ažurira se dashboard za praćenje kvalitete menija s novim podacima iz izvještaja 
 Alternativni procesi | U slučaju tehničkih problema, sustav pokušava ponoviti proces nakon određenog vremena. <br/> Ako postoji nedovoljan broj recenzija, sustav obavještava voditelja da izvještaj ne može biti generiran i predlaže sljedeće korake (npr. čekanje na više recenzija ili pregled dostupnih podataka).
 
-## 2.3.2 Skice ekrana uključenih u slučaj korištenja _Generiranje izvještaja o ocjenama menija_
+## 2.3.2 Skice ekrana uključenih u slučaj korištenja _Generiranje izvještaja o menijima s prosječnim ocjenama ispod prosjeka_
 
 ![Generiranje izvještaja - Login](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/4911e235-db3a-46f0-b0e1-8d93d658f3fe)
 ![Izvještaj voditelju smjene](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/fbe2b38a-4f48-410b-b865-9028d26b983b)
@@ -105,5 +105,19 @@ Nakon obrade, sustav generira izvještaj. Generirani izvještaj šalje se vodite
 
 ![Dijagram slijeda - Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/ef4ddaf0-bafe-4e63-8fed-ab8943a238a6)
 
-## 2.3.4 Dijagram aktivnosti za slučaj korištenja _Generiranje izvještaja o ocjenama menija_
+## 2.3.4 Dijagram aktivnosti za slučaj korištenja _Generiranje izvještaja o menijima s prosječnim ocjenama ispod prosjekaa_
 ![Dijagram aktivnosti - Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/1041e073-6b48-489d-a08c-d7a8ee14f364)
+
+## 2.3.5 Dijagram klasa za slučaj korištenja _Generiranje izvještaja o menijima s prosječnim ocjenama ispod prosjekaa_
+Klasa Recenzija ima atribute recenzijaId, ocjenaOkusa, ocjenaKolicine, komentar, datumVrijeme i jeloId koji identificiraju recenziju i povezuju je s određenim jelom. Metoda dohvatiOcjenu vraća prosječnu ocjenu recenzije.
+
+Klasa Jelo uključuje atribute jeloId, naziv, opis i recenzije, što omogućuje pohranjivanje informacija o jelu i povezanih recenzija. Metode dohvatiProsjecnuOcjenu, ispodPraga i dohvatiRecenzije koriste se za dohvat prosječne ocjene, provjeru je li ocjena ispod zadanog praga i dohvaćanje povezanih recenzija.
+
+Klasa UpraviteljRecenzija ima atribute minRecenzija i pragProsjeka, koji definiraju minimalni broj recenzija i prag za prosjek ocjena. Metode provjeriDostupnostRecenzija, dohvatiRecenzije, izračunajProsjek i generirajIzvještaj koriste se za provjeru dostupnosti recenzija, dohvaćanje svih recenzija, izračunavanje prosjeka ocjena i generiranje izvještaja.
+
+Klasa Izvještaj uključuje atribute datumKreiranja, naslov, jeloSNajmanjomOcjenomNaziv, jeloSNajmanjomOcjenomId, najnizaOcjena i najvisaOcjena, što omogućuje pohranjivanje informacija o izvještaju. Metode dohvatiSadržaj i pošaljiIzvještaj koriste se za dohvaćanje sadržaja izvještaja i slanje izvještaja primatelju.
+
+Upravitelj recenzija koristi sve ove klase kako bi prikupljao i obrađivao recenzije, izračunavao prosječne ocjene jela i generirao izvještaje koji pomažu u upravljanju kvalitetom hrane u menzi. Izvještaji se generiraju i šalju voditelju menze kako bi se mogli poduzeti odgovarajući koraci za poboljšanje usluge.
+
+
+![Dijagram klasa - Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/1df393f4-048f-423b-95c0-7691146a1aa6)
