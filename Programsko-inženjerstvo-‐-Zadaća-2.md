@@ -30,7 +30,7 @@ Naslov | Opis
 -| -|
 Naziv | Slučaj korištenja: "Recenziranje jela"
 Kratki opis | Studenti mogu recenzirati jela koja su konzumirali, pružajući ocjene za okus i količinu, uz mogućnost dodavanja komentara kako bi unaprijedili kvalitetu usluge studentskog restorana.
-Sudionici | Student bira opciju za dodavanje recenzije unutar aplikacije nakon što je konzumirao jelo
+Sudionici | Student – glavni sudionik koji inicira slučaj korištenja
 Okidači| Student bira opciju za dodavanje recenzije unutar aplikacije nakon što je konzumirao jelo.
 Preduvjet | Student mora biti autentificiran i mora postojati narudžba povezana s njegovim korisničkim računom koja nije starija od 24 sata. <br/> Student nije prethodno recenzirao tu specifičnu narudžbu.
 Stanje sustava nakon uspješnog izvršenja | Recenzija je dodana u sustav. <br/> Ako je primjenjivo, studentu se dodjeljuju bodovi za recenziju.
@@ -52,9 +52,12 @@ Alternativni procesi | **A** <br/> (1-2) Student slijedi standardni proces. <br/
 
 ## 2.2.3 Dijagram slijeda _Recenziranje jela_
 
-Student pregledava povijest svojih narudžbi u _Studentaste_ sustavu (koje sustav dohvaća iz baze) te zatim odabire jelo koje želi recenzirati. Sustav preko repozitorija recenzija i sloja za pristup bazi podataka provjerava mogućnost recenziranja i prikazuje opciju recenziranja ukoliko jelo nije već ocijenjeno. Student unosi ocjenu za okus i količinu, a može opcionalno dodati i komentar. Nakon što student potvrdi recenziju, sustav obrađuje unos, pohranjuje recenziju u bazu podataka te ažurira dodatne bodove studenta za sudjelovanje u recenziranju.
+Student pregledava povijest svojih narudžbi u _Studentaste_ sustavu (koje sustav dohvaća iz baze podataka) te zatim odabire jelo koje želi recenzirati. Sustav preko repozitorija recenzija i sloja za pristup bazi podataka provjerava mogućnost recenziranja i prikazuje opciju recenziranja ukoliko jelo nije već ocijenjeno. Student unosi ocjenu za okus i količinu, a može opcionalno dodati i komentar. Nakon što student potvrdi recenziju, sustav obrađuje unos, pohranjuje recenziju u bazu podataka te ažurira dodatne bodove studenta za sudjelovanje u recenziranju.
 
 ![Dijagram slijeda - Recenziranje jela ](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/8b643a56-a9b5-4d8c-948e-ecf60d8bf238)
+
+## 2.2.4 Dijagram aktivnosti _Recenziranje jela_
+![Dijagram aktivnosti - Recenziranje jela](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/5d572627-2df1-428a-b3c2-fcdc5bc0a519)
 
 
 # 2.3 Specifikacija slučaja korištenja _Generiranje izvještaja o ocjenama menija_
