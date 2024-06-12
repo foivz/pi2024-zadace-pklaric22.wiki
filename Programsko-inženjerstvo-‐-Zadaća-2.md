@@ -96,5 +96,12 @@ Alternativni procesi | U slučaju tehničkih problema, sustav pokušava ponoviti
 ![Izvještaj voditelju smjene](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/fbe2b38a-4f48-410b-b865-9028d26b983b)
 
 ## 2.3.3 Dijagram slijeda za slučaj korištenja _Generiranje izvještaja o ocjenama menija_
+Voditelj menze inicira proces generiranja izvještaja putem sustava koji automatski pokreće provjeru recenzija za prethodni period. Sustav dohvaća recenzije iz baze podataka kroz sloj za pristup bazi podataka. Nakon što dobije podatke o recenzijama, sustav broji recenzije i obrađuje ih.
+
+U slučaju da je broj recenzija manji od zadanog praga, sustav obavještava voditelja menze i predlaže korake za rješavanje problema. Ako je broj recenzija dovoljan, sustav filtrira menije s ocjenama ispod praga i šalje filtrirane podatke.
+
+Nakon obrade, sustav generira izvještaj. Generirani izvještaj šalje se voditelju menze putem e-maila. Cijeli proces omogućava voditelju menze da dobije pregled recenzija i poduzme potrebne akcije za poboljšanje kvalitete usluge u menzi.
+
+
 ![Dijagram slijeda - Generiranje izvještaja](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/ef4ddaf0-bafe-4e63-8fed-ab8943a238a6)
 
