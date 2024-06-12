@@ -58,7 +58,7 @@ Student pregledava povijest svojih narudžbi u _Studentaste_ sustavu (koje susta
 
 ## 2.2.4 Dijagram aktivnosti _Recenziranje jela_
 ![Dijagram aktivnosti - Recenziranje jela](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/5d572627-2df1-428a-b3c2-fcdc5bc0a519)
-
+!Slika je slabo vidljiva. Klikom na  desni klik-> Otvori u novom prozoru slika je čitljiva!
 
 # 2.3 Specifikacija slučaja korištenja _Generiranje izvještaja o ocjenama menija_
 ## 2.3.1 Detaljna specifikacija slučaja korištenja _Generiranje izvještaja o ocjenama menija_
