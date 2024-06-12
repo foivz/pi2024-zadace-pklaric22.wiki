@@ -20,7 +20,8 @@ Drugi slučaj korištenja koji će se detaljno obraditi jest Generiranje izvješ
 
 <br/>
 <br/>
-![Recenziranje jela](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/3d67b78d-ed96-428c-82af-e46628f00412)
+
+![DIJAGRAM SLUČAJEVA KORIŠTENJA - Studentaste](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/55a119c0-a4f1-47e6-9b5c-bdafee096106)
 
 # 2.2 Specifikacija slučaja korištenja _Recenziranje jela_
 ## 2.2.1 Detaljna specifikacija _Recenziranje jela_
@@ -49,8 +50,11 @@ Alternativni procesi | **Ako narudžba ne postoji ili je starija od 24 sata:** S
 ![Recenziranje jela - Sve recenzije](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/5cd80361-c8c3-4da9-bd61-a349e96a0d9f)
 
 
-## 2.2.3 Dijagram slijeda _Dodavanje recenzije_
+## 2.2.3 Dijagram slijeda _Recenziranje jela_
 
+Student pregledava povijest svojih narudžbi u _Studentaste_ sustavu (koje sustav dohvaća iz baze) te zatim odabire jelo koje želi recenzirati. Sustav preko repozitorija recenzija i sloja za pristup bazi podataka provjerava mogućnost recenziranja i prikazuje opciju recenziranja ukoliko jelo nije već ocijenjeno. Student unosi ocjenu za okus i količinu, a može opcionalno dodati i komentar. Nakon što student potvrdi recenziju, sustav obrađuje unos, pohranjuje recenziju u bazu podataka te ažurira dodatne bodove studenta za sudjelovanje u recenziranju.
+
+![Dijagram slijeda - Recenziranje jela ](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/8b643a56-a9b5-4d8c-948e-ecf60d8bf238)
 
 
 # 2.3 Specifikacija slučaja korištenja _Generiranje izvještaja o ocjenama menija_
@@ -68,7 +72,7 @@ Stanje sustava nakon pojave iznimke |Izvještaj nije generiran ili poslan. <br/>
 Standardni proces | 1. Sustav na temelju unaprijed definiranog vremenskog rasporeda ili okidača pokreće generiranje izvještaja. <br/> 2. Provodi se obrada i analiza recenzija menija unutar definiranog vremenskog perioda. <br/> 3. Izračunavaju se prosječne ocjene za svaki meni. <br/> 4. Sustav identificira menije s prosječnim ocjenama ispod praga i priprema podatke za izvještaj. <br/> 5. Sustav generira izvještaj i šalje ga voditelju menze putem emaila ili unutar aplikacije. <br/> 6. Ažurira se dashboard za praćenje kvalitete menija s novim podacima iz izvještaja. 
 Alternativni procesi | U slučaju tehničkih problema, sustav pokušava ponoviti proces nakon određenog vremena. <br/> Ako postoji nedovoljan broj recenzija, sustav obavještava voditelja da izvještaj ne može biti generiran i predlaže sljedeće korake (npr. čekanje na više recenzija ili pregled dostupnih podataka).
 
-## 2.3.2 Skice ekrana uključenih u _Generiranje izvještaja o ocjenama menija_
+## 2.3.2 Skice ekrana uključenih u _Generiranje izvještaja o ocjenama menija_A
 ![Izvještaj voditelju smjene](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/a305ffcb-3c7b-4625-a246-d903d4135036)
 
 
