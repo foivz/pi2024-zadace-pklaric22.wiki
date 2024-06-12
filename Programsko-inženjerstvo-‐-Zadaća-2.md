@@ -60,6 +60,19 @@ Student pregledava povijest svojih narudžbi u _Studentaste_ sustavu (koje susta
 ![Dijagram aktivnosti - Recenziranje jela](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/5d572627-2df1-428a-b3c2-fcdc5bc0a519)
 !Slika je slabo vidljiva. Klikom na  desni klik-> Otvori u novom prozoru slika je čitljiva!
 
+## 2.2.5 Dijagram klasa _Recenziranje jela_
+Klasa Student ima atribute studentId, ime, email i korisnickoIme, koji identificiraju studenta i omogućuju njegovo prijavljivanje u sustav. Klasa također ima metode prijaviSe i odjaviSe, kao i metodu ostaviRecenziju koja omogućuje studentu da ostavi recenziju jela specificirajući jelo_id, ocjena_okusa, ocjena_kolicine i opcionalni komentar.
+
+
+Klasa Narudžba sadrži atribute narudzbaId, datumVrijeme, listaJela i studentId, koji omogućuju praćenje narudžbi koje su studenti napravili. Metoda getNarudzbeStudenata vraća listu narudžbi za određene studente.
+
+
+Klasa Recenzija uključuje atribute recenzijaId, ocjenaOkusa, ocjenaKolicine i komentar, koji omogućuju detaljno ocjenjivanje jela. Metode kreirajRecenziju, validirajRecenziju, dodajRecenziju, prikaziGresku i prikaziUspjesnuPoruku koriste se za kreiranje i validaciju recenzija te za prikazivanje odgovarajućih poruka korisniku.
+
+>br/>
+![Recenziranje jela - dijagram klasa](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/b9a8e728-5a49-469b-897f-adec7fec27e7)
+
+Klasa Jelo ima atribute jeloId, naziv i opis, koji opisuju jelo dostupno za recenziju. Metoda getJeloInfo vraća informacije o jelu.
 # 2.3 Specifikacija slučaja korištenja _Generiranje izvještaja o ocjenama menija_
 ## 2.3.1 Detaljna specifikacija slučaja korištenja _Generiranje izvještaja o ocjenama menija_
 Naslov | Opis
