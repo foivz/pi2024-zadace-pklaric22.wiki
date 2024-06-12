@@ -129,4 +129,6 @@ Upravitelj recenzija koristi sve ove klase kako bi prikupljao i obrađivao recen
 ![Kompletan DK](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/379ef219-8ee5-4dfb-9310-19b42b665042)
 
 
+# 2.5 Kompletan model podataka
 
+![ERA](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/f6d42f14-e63a-4923-92a0-47c120070957)
