@@ -22,8 +22,8 @@ Drugi slučaj korištenja koji će se detaljno obraditi jest Generiranje izvješ
 <br/>
 ![Recenziranje jela](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/3d67b78d-ed96-428c-82af-e46628f00412)
 
-# 2.2 Specifikacija slučaja korištenja _Dodavanje recenzije_
-## 2.2.1 Detaljna specifikacija _Dodavanje recenzije_
+# 2.2 Specifikacija slučaja korištenja _Recenziranje jela_
+## 2.2.1 Detaljna specifikacija _Recenziranje jela_
 
 Naslov | Opis
 -| -|
@@ -40,9 +40,14 @@ Alternativni procesi | **Ako narudžba ne postoji ili je starija od 24 sata:** S
 
 ## 2.2.2 Skice ekrana uključenih u _Dodavanje recenzije_
 
-![Prijava u sustav](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/3ddabb86-91e1-4be7-99ed-f4af57676544) <br>
-![Recenzija menia](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/3739af1b-da36-4992-8ef3-86f399383e9a) <br>
-![Moje recenzije - povijest](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/7e269a5f-72f2-41e1-8500-230057ee45c5) <be>
+![Recenziranje jela - Login](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/1e936c0d-de5f-4f49-a6a7-f646180e3d39)
+![Recenziranje jela - Glavni izbornik](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/63a1ccfc-7fa4-495d-83e8-ffcee2751a74)
+![Recenziranje jela - Povijest narudžbi](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/4205c8c7-27b2-4e6a-8e98-0e52a5ad6d04)
+![Recenziranje jela - Recenzija narudžbe](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/0cfe3ea5-e789-48fb-abc6-740bda54ec43)
+![Recenziranje jela - Uspješna recenzija](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/c5b537e3-11a5-40c1-8cc4-f03d6bf6ef97)
+![Recenziranje jela - Već recenzirano](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/d3880a44-02fa-4df2-8f04-a83e974a3731)
+![Recenziranje jela - Sve recenzije](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/5cd80361-c8c3-4da9-bd61-a349e96a0d9f)
+
 
 ## 2.2.3 Dijagram slijeda _Dodavanje recenzije_
 
