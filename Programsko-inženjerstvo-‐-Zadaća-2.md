@@ -10,7 +10,14 @@ Akademska godina: 2023./2024.
 Datum izrade: 21.04.2024.
 
 # 2.1 Opis slučajeva korištenja
-Dijagramom slučaja korištenja opisani su slučajevi korištenja funkcionalnosti sustava i njihov međusobni odnos bez ulaženja u specifične detalje implementacije. Sustav _Studentaste_ prikazan je kao središnji dio dijagrama.
+Dijagramom slučaja korištenja opisani su slučajevi korištenja funkcionalnosti sustava i njihov međusobni odnos bez ulaženja u specifične detalje implementacije. U nastavku će se detaljno razraditi dva slučaja korištenja sustava _Studentaste_. 
+
+
+Prvi slučaj korištenja koji će se detaljno obraditi jest Recenziranje jela. Njegova glavna ideja je pružanje mogućnosti studentima da ostave svoju povratnu informaciju i ocijene jelo koje su netom konzumirali. 
+
+
+Drugi slučaj korištenja koji će se detaljno obraditi jest Generiranje izvještaja o menijima s prosječnim ocjenama ispod prosjeka. Ovaj slučaj korištenja omogućavati će generiranje i slanje izvještaja voditelju menze o prosječnim ocjenama menija ispod prosjeka što omogućuje brzu reakciju i prilagodbu ponude menija. Ukoliko neki meni konstantno dobiva loše recenzije bit će izmijenjen ili uklonjen.
+
 <br/>
 <br/>
 ![Recenziranje jela](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/3d67b78d-ed96-428c-82af-e46628f00412)
