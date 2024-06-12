@@ -39,7 +39,7 @@ Stanje sustava nakon pojave iznimke | Sustav ne dopušta unos recenzije i prikaz
 Standardni proces | 1. Student odabire opciju za dodavanje recenzije unutar aplikacije. <br/> 2. Sustav provjerava da li postoji valjana narudžba. <br/> 3. Student unosi ocjenu za okus i količinu. <br/> 4. Student opcionalno dodaje tekstualni komentar. <br/> 5. Student potvrđuje i šalje recenziju. <br/> 6. Sustav pohranjuje recenziju i ažurira podatke. <br/> 7. Sustav dodjeljuje bodove studentu, ako je primjenjivo.
 Alternativni procesi | **Ako narudžba ne postoji ili je starija od 24 sata:** Student dobiva poruku o grešci i povratak na prethodni korak bez mogućnosti dodavanja recenzije. <br/> **Ako je student već recenzirao narudžbu:** Sustav prikazuje poruku da je recenzija već dana i ne dozvoljava daljnje akcije.
 
-## 2.2.2 Skice ekrana uključenih u _Dodavanje recenzije_
+## 2.2.2 Skice ekrana uključenih u _Recenziranje jela_
 
 ![Recenziranje jela - Login](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/1e936c0d-de5f-4f49-a6a7-f646180e3d39)
 ![Recenziranje jela - Glavni izbornik](https://github.com/foivz/pi2024-zadace-pklaric22/assets/162930139/63a1ccfc-7fa4-495d-83e8-ffcee2751a74)
